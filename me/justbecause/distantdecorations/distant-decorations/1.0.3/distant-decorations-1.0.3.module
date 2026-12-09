@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.justbecause.distantdecorations",
+    "module": "distant-decorations",
+    "version": "1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "distant-decorations-1.0.3.jar",
+          "url": "distant-decorations-1.0.3.jar",
+          "size": 114253,
+          "sha512": "595ed7d9b770a01eef97629827a3891fecdbec8d8011631619614280ec05aefe374a5dbbde3ea9539141c32d96c2b31a78fc3d43206fbb244104f029e6df158c",
+          "sha256": "7c7260126bf8c0cd7b0963d28e15034f35c68e17b1857cae3fd6d53ede85014c",
+          "sha1": "7116aa4310f03d54d850a0d9c3bd72a70b1acdaa",
+          "md5": "95d6ddcca0c218b108599dce90a5656e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.160.0+26.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "distant-decorations-1.0.3.jar",
+          "url": "distant-decorations-1.0.3.jar",
+          "size": 114253,
+          "sha512": "595ed7d9b770a01eef97629827a3891fecdbec8d8011631619614280ec05aefe374a5dbbde3ea9539141c32d96c2b31a78fc3d43206fbb244104f029e6df158c",
+          "sha256": "7c7260126bf8c0cd7b0963d28e15034f35c68e17b1857cae3fd6d53ede85014c",
+          "sha1": "7116aa4310f03d54d850a0d9c3bd72a70b1acdaa",
+          "md5": "95d6ddcca0c218b108599dce90a5656e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "distant-decorations-1.0.3-sources.jar",
+          "url": "distant-decorations-1.0.3-sources.jar",
+          "size": 49949,
+          "sha512": "dfbbc8f3f3ca91d5c72d52f11cd1966782fc493ce47abbef81c715a2c164f25162ec0ce2cf3d3d9eceb20416d963ff0bc4715674ea9b8a3b94e275a9e1f9fb9e",
+          "sha256": "6c46e5397b6ba9c4011936ae97ff603ac22f470b8d0253b1365453f5ae55782f",
+          "sha1": "7a924423ddee666c54aade1153d64bd3daf12121",
+          "md5": "b5df391885822f7ca6e2dfb456e1a02f"
+        }
+      ]
+    }
+  ]
+}
