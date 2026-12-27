@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "town.lampas",
+    "module": "haruhi",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "haruhi-0.11.0.jar",
+          "url": "haruhi-0.11.0.jar",
+          "size": 1844001,
+          "sha512": "12372aabfa7727883cd19b4b61daa8024f08220d7cd076909595b4095dba5a2ad2d1147fd7c33777af55d93432548ec02c742ea57a4c6c99afd99d3afcc644a5",
+          "sha256": "529da0ff4bb7db836884d9d8609cfe83baf9523788000536193168ff8b087d7c",
+          "sha1": "26a2223de6f9fdc1bb024f5f47830c7b3c78a476",
+          "md5": "1133234e1d7eb7db2b18a1fd37a2d5fb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.3"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.158.0+26.2"
+          }
+        },
+        {
+          "group": "org.postgresql",
+          "module": "postgresql",
+          "version": {
+            "requires": "42.7.7"
+          }
+        },
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "7.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "haruhi-0.11.0.jar",
+          "url": "haruhi-0.11.0.jar",
+          "size": 1844001,
+          "sha512": "12372aabfa7727883cd19b4b61daa8024f08220d7cd076909595b4095dba5a2ad2d1147fd7c33777af55d93432548ec02c742ea57a4c6c99afd99d3afcc644a5",
+          "sha256": "529da0ff4bb7db836884d9d8609cfe83baf9523788000536193168ff8b087d7c",
+          "sha1": "26a2223de6f9fdc1bb024f5f47830c7b3c78a476",
+          "md5": "1133234e1d7eb7db2b18a1fd37a2d5fb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "haruhi-0.11.0-sources.jar",
+          "url": "haruhi-0.11.0-sources.jar",
+          "size": 298809,
+          "sha512": "7780c47a630d65fd0a49d0abefd29c7eeae5574b15c255a8d9a7defd21e0a8a60553b3909e2e59c28a3dd46904df2bbe120a6626974a0214de660ab510056d6e",
+          "sha256": "ca2e849185ba452c1bd5d3fcdfe5c8b57474b51d668f8431f08db3476547bd41",
+          "sha1": "8ab42595b289d83dff3d9eed273f30b7139f4cdc",
+          "md5": "da556c3f1309f0b1066cb4a0a0793af2"
+        }
+      ]
+    }
+  ]
+}
